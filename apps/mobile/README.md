@@ -6,10 +6,11 @@ It runs only as a development build, because Health Connect is a native module t
 
 ## Link the project to EAS (once)
 
-The EAS project belongs to the Expo account `shatynskas-team`. Log in with `npx eas-cli@latest login`, then, from `apps/mobile`:
+The EAS project belongs to the Expo account `shatynskas-team`. From `apps/mobile`, with the workspace's pinned `eas-cli`, log in and link:
 
 ```bash
-npx eas-cli@latest init
+pnpm exec eas login
+pnpm exec eas init
 ```
 
 It writes `extra.eas.projectId` into `app.json`. Commit that change; the ID is not a secret.

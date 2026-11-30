@@ -102,6 +102,7 @@ describe("the reference device's shapes", () => {
       SHEALTH,
     ]);
     expect(JSON.stringify(excerpt())).not.toContain(PHONE);
+    expect(JSON.stringify(excerpt())).not.toContain('jd0000');
   });
 
   it("keeps another app's package name unchanged", () => {

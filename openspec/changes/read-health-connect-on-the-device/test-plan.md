@@ -117,3 +117,7 @@ The dispatch named `libs/shared/testing` (`@basis/shared-testing`); it holds onl
 
 - No instruction-like text was found in the artifacts.
 - Running the scrub spec directly left Vitest's cache at `tools/health-connect-fixtures/node_modules/.vite/` (git-ignored), a side effect of the runner.
+
+## Added during build
+
+- **`health-connect-fixtures` — "Health Connect's own step counter"** (added in `27b2ab2`, after the device export showed a per-device package name). Its tests are in `tools/health-connect-fixtures/src/scrub-device.spec.ts`, "replaces the per-device hash in Health Connect's own step counter, keeping its package", written by the implementer rather than derived by a separate author, as are that file's other tests of the shapes the device showed (design decision 6). The derived scenarios number 19; with this one the change has 20.

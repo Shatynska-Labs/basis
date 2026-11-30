@@ -1,0 +1,4043 @@
+{
+  "exportedAt": "2026-01-12T16:18:09.228Z",
+  "range": {
+    "start": "2026-01-05T16:18:09.228Z",
+    "end": "2026-01-12T16:18:09.228Z"
+  },
+  "library": {
+    "name": "react-native-health-connect",
+    "version": "4.1.3"
+  },
+  "types": {
+    "Steps": {
+      "status": "read",
+      "records": [
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T16:33:08.014Z",
+            "id": "Steps-1"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T16:33:08.010Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T16:32:56.010Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T16:34:58.822Z",
+            "id": "Steps-2"
+          },
+          "count": 32,
+          "endTime": "2026-01-05T16:34:06.953Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T16:33:08.010Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T17:42:17.054Z",
+            "id": "Steps-3"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T17:42:17.040Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T17:42:05.040Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T17:46:46.470Z",
+            "id": "Steps-4"
+          },
+          "count": 28,
+          "endTime": "2026-01-05T17:45:11.189Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T17:42:17.040Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T18:33:01.575Z",
+            "id": "Steps-5"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T18:33:01.541Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T18:32:49.541Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T18:43:27.779Z",
+            "id": "Steps-6"
+          },
+          "count": 16,
+          "endTime": "2026-01-05T18:43:27.777Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T18:42:55.777Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T18:45:01.479Z",
+            "id": "Steps-7"
+          },
+          "count": 26,
+          "endTime": "2026-01-05T18:44:03.637Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T18:43:27.777Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T18:58:06.043Z",
+            "id": "Steps-8"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T18:58:06.037Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T18:57:54.037Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T18:59:06.070Z",
+            "id": "Steps-9"
+          },
+          "count": 1,
+          "endTime": "2026-01-05T18:58:06.524Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T18:58:06.037Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:02:17.121Z",
+            "id": "Steps-10"
+          },
+          "count": 12,
+          "endTime": "2026-01-05T20:02:17.086Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:01:53.086Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:06:13.946Z",
+            "id": "Steps-11"
+          },
+          "count": 1,
+          "endTime": "2026-01-05T20:02:17.403Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:02:17.086Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:09:43.159Z",
+            "id": "Steps-12"
+          },
+          "count": 8,
+          "endTime": "2026-01-05T20:09:22.105Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:02:17.403Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:28:09.249Z",
+            "id": "Steps-13"
+          },
+          "count": 12,
+          "endTime": "2026-01-05T20:28:09.246Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:27:45.246Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:29:09.263Z",
+            "id": "Steps-14"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T20:28:32.449Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:28:09.246Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:33:24.285Z",
+            "id": "Steps-15"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T20:33:24.282Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:33:12.282Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:34:24.296Z",
+            "id": "Steps-16"
+          },
+          "count": 1,
+          "endTime": "2026-01-05T20:33:24.895Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:33:24.282Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:35:51.552Z",
+            "id": "Steps-17"
+          },
+          "count": 6,
+          "endTime": "2026-01-05T20:35:51.548Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:35:39.548Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-05T20:36:51.564Z",
+            "id": "Steps-18"
+          },
+          "count": 2,
+          "endTime": "2026-01-05T20:35:52.753Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T20:35:51.548Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-06T21:25:51.185Z",
+            "id": "Steps-19"
+          },
+          "count": 1029,
+          "endTime": "2026-01-06T21:59:59.999Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-05T22:00:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T05:54:35.182Z",
+            "id": "Steps-20"
+          },
+          "count": 12,
+          "endTime": "2026-01-06T05:54:35.142Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T05:54:11.142Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T05:55:54.933Z",
+            "id": "Steps-21"
+          },
+          "count": 18,
+          "endTime": "2026-01-06T05:55:44.539Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T05:54:35.142Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T05:58:01.159Z",
+            "id": "Steps-22"
+          },
+          "count": 27,
+          "endTime": "2026-01-06T05:57:55.094Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T05:55:44.539Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T08:49:58.722Z",
+            "id": "Steps-23"
+          },
+          "count": 6,
+          "endTime": "2026-01-06T08:49:58.676Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T08:49:46.676Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T08:50:58.738Z",
+            "id": "Steps-24"
+          },
+          "count": 2,
+          "endTime": "2026-01-06T08:49:59.775Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T08:49:58.676Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T08:57:29.419Z",
+            "id": "Steps-25"
+          },
+          "count": 6,
+          "endTime": "2026-01-06T08:57:29.385Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T08:57:17.385Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T08:58:29.432Z",
+            "id": "Steps-26"
+          },
+          "count": 8,
+          "endTime": "2026-01-06T08:57:34.184Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T08:57:29.385Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T09:18:02.824Z",
+            "id": "Steps-27"
+          },
+          "count": 12,
+          "endTime": "2026-01-06T09:18:02.821Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T09:17:38.821Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T09:19:17.332Z",
+            "id": "Steps-28"
+          },
+          "count": 3,
+          "endTime": "2026-01-06T09:18:04.532Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T09:18:02.821Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T09:28:19.819Z",
+            "id": "Steps-29"
+          },
+          "count": 6,
+          "endTime": "2026-01-06T09:28:19.799Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T09:28:07.799Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 2,
+            "device": {
+              "type": 2
+            },
+            "dataOrigin": "com.android.healthconnect.phone.device",
+            "lastModifiedTime": "2026-01-06T09:29:24.666Z",
+            "id": "Steps-30"
+          },
+          "count": 29,
+          "endTime": "2026-01-06T09:28:58.277Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-06T09:28:19.799Z"
+        }
+      ],
+      "dailyTotals": {
+        "status": "read",
+        "totals": [
+          {
+            "endTime": "2026-01-06T00:00:00",
+            "startTime": "2026-01-05T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 2411
+            }
+          },
+          {
+            "endTime": "2026-01-07T00:00:00",
+            "startTime": "2026-01-06T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 4917
+            }
+          },
+          {
+            "endTime": "2026-01-08T00:00:00",
+            "startTime": "2026-01-07T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 1099
+            }
+          },
+          {
+            "endTime": "2026-01-09T00:00:00",
+            "startTime": "2026-01-08T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 12098
+            }
+          },
+          {
+            "endTime": "2026-01-10T00:00:00",
+            "startTime": "2026-01-09T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 3452
+            }
+          },
+          {
+            "endTime": "2026-01-11T00:00:00",
+            "startTime": "2026-01-10T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 11176
+            }
+          },
+          {
+            "endTime": "2026-01-12T00:00:00",
+            "startTime": "2026-01-11T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 13473
+            }
+          },
+          {
+            "endTime": "2026-01-12T18:18:09.228",
+            "startTime": "2026-01-12T00:00:00",
+            "result": {
+              "dataOrigins": [
+                "com.android.healthconnect.phone.device",
+                "com.sec.android.app.shealth"
+              ],
+              "COUNT_TOTAL": 769
+            }
+          }
+        ]
+      }
+    },
+    "HeartRate": {
+      "status": "read",
+      "records": [
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-1"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T16:10:29.237Z"
+            }
+          ],
+          "endTime": "2026-01-07T16:10:29.237Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T16:10:29.237Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-2"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T16:20:29.352Z"
+            }
+          ],
+          "endTime": "2026-01-07T16:20:29.352Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T16:20:29.352Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-3"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 81,
+              "time": "2026-01-07T16:30:31.044Z"
+            }
+          ],
+          "endTime": "2026-01-07T16:30:31.044Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T16:30:31.044Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-4"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T16:40:29.284Z"
+            }
+          ],
+          "endTime": "2026-01-07T16:40:29.284Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T16:40:29.284Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-5"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 86,
+              "time": "2026-01-07T17:00:55.852Z"
+            }
+          ],
+          "endTime": "2026-01-07T17:00:55.852Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T17:00:55.852Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-6"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 87,
+              "time": "2026-01-07T17:30:32.792Z"
+            }
+          ],
+          "endTime": "2026-01-07T17:30:32.792Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T17:30:32.792Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-7"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 80,
+              "time": "2026-01-07T17:40:58.620Z"
+            }
+          ],
+          "endTime": "2026-01-07T17:40:58.620Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T17:40:58.620Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-8"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 82,
+              "time": "2026-01-07T17:50:58.620Z"
+            }
+          ],
+          "endTime": "2026-01-07T17:50:58.620Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T17:50:58.620Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-9"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T18:00:29.319Z"
+            }
+          ],
+          "endTime": "2026-01-07T18:00:29.319Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T18:00:29.319Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-10"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 80,
+              "time": "2026-01-07T18:10:29.349Z"
+            }
+          ],
+          "endTime": "2026-01-07T18:10:29.349Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T18:10:29.349Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-11"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 83,
+              "time": "2026-01-07T18:40:29.366Z"
+            }
+          ],
+          "endTime": "2026-01-07T18:40:29.366Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T18:40:29.366Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-12"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 90,
+              "time": "2026-01-07T19:11:00.661Z"
+            }
+          ],
+          "endTime": "2026-01-07T19:11:00.661Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T19:11:00.661Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-13"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 83,
+              "time": "2026-01-07T19:30:58.543Z"
+            }
+          ],
+          "endTime": "2026-01-07T19:30:58.543Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T19:30:58.543Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-14"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 84,
+              "time": "2026-01-07T19:40:29.296Z"
+            }
+          ],
+          "endTime": "2026-01-07T19:40:29.296Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T19:40:29.296Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-15"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 100,
+              "time": "2026-01-07T19:50:29.296Z"
+            }
+          ],
+          "endTime": "2026-01-07T19:50:29.296Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T19:50:29.296Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-16"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 62,
+              "time": "2026-01-07T20:00:29.346Z"
+            }
+          ],
+          "endTime": "2026-01-07T20:00:29.346Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T20:00:29.346Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-17"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 125,
+              "time": "2026-01-07T20:12:11.317Z"
+            }
+          ],
+          "endTime": "2026-01-07T20:12:11.317Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T20:12:11.317Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-18"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 88,
+              "time": "2026-01-07T20:20:29.293Z"
+            }
+          ],
+          "endTime": "2026-01-07T20:20:29.293Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T20:20:29.293Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-07T20:38:57.996Z",
+            "id": "HeartRate-19"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 84,
+              "time": "2026-01-07T20:30:29.293Z"
+            }
+          ],
+          "endTime": "2026-01-07T20:30:29.293Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T20:30:29.293Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-20"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 92,
+              "time": "2026-01-07T20:40:29.296Z"
+            }
+          ],
+          "endTime": "2026-01-07T20:40:29.296Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T20:40:29.296Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-21"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T20:50:29.299Z"
+            }
+          ],
+          "endTime": "2026-01-07T20:50:29.299Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T20:50:29.299Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-22"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:40:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:41:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T21:42:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T21:43:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:44:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:45:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:46:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:47:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:48:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T21:49:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:50:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:51:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:52:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T21:53:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:54:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:55:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T21:56:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:57:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T21:58:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T21:59:00Z"
+            }
+          ],
+          "endTime": "2026-01-07T21:59:59.999Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T21:00:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-23"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T21:00:29.360Z"
+            }
+          ],
+          "endTime": "2026-01-07T21:00:29.360Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T21:00:29.360Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-24"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T21:10:29.360Z"
+            }
+          ],
+          "endTime": "2026-01-07T21:10:29.360Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T21:10:29.360Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-25"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T21:20:29.305Z"
+            }
+          ],
+          "endTime": "2026-01-07T21:20:29.305Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T21:20:29.305Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-26"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T21:30:29.305Z"
+            }
+          ],
+          "endTime": "2026-01-07T21:30:29.305Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T21:30:29.305Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-27"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:00:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:01:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:02:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:03:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:04:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:05:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:06:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:07:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:08:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:09:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:10:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:11:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:12:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:13:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:14:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:15:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:16:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:17:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:18:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:19:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:20:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:21:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:22:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:23:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:24:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T22:25:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:26:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:27:00Z"
+            },
+            {
+              "beatsPerMinute": 83,
+              "time": "2026-01-07T22:28:00Z"
+            },
+            {
+              "beatsPerMinute": 90,
+              "time": "2026-01-07T22:29:00Z"
+            },
+            {
+              "beatsPerMinute": 81,
+              "time": "2026-01-07T22:30:00Z"
+            },
+            {
+              "beatsPerMinute": 83,
+              "time": "2026-01-07T22:31:00Z"
+            },
+            {
+              "beatsPerMinute": 83,
+              "time": "2026-01-07T22:32:00Z"
+            },
+            {
+              "beatsPerMinute": 83,
+              "time": "2026-01-07T22:33:00Z"
+            },
+            {
+              "beatsPerMinute": 82,
+              "time": "2026-01-07T22:34:00Z"
+            },
+            {
+              "beatsPerMinute": 82,
+              "time": "2026-01-07T22:35:00Z"
+            },
+            {
+              "beatsPerMinute": 81,
+              "time": "2026-01-07T22:36:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:37:00Z"
+            },
+            {
+              "beatsPerMinute": 80,
+              "time": "2026-01-07T22:38:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:39:00Z"
+            },
+            {
+              "beatsPerMinute": 80,
+              "time": "2026-01-07T22:40:00Z"
+            },
+            {
+              "beatsPerMinute": 82,
+              "time": "2026-01-07T22:41:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:42:00Z"
+            },
+            {
+              "beatsPerMinute": 79,
+              "time": "2026-01-07T22:43:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:44:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:45:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:46:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:47:00Z"
+            },
+            {
+              "beatsPerMinute": 79,
+              "time": "2026-01-07T22:48:00Z"
+            },
+            {
+              "beatsPerMinute": 80,
+              "time": "2026-01-07T22:49:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:50:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T22:51:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-07T22:52:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:53:00Z"
+            },
+            {
+              "beatsPerMinute": 78,
+              "time": "2026-01-07T22:54:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T22:55:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T22:56:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T22:57:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T22:58:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T22:59:00Z"
+            }
+          ],
+          "endTime": "2026-01-07T22:59:59.999Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T22:00:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-28"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:00:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:01:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:02:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:03:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:04:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:05:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:06:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:07:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:08:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:09:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:10:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:11:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:12:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:13:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:14:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:15:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:16:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:17:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:18:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:19:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:20:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:21:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:22:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:23:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:24:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-07T23:25:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:26:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:27:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:28:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:29:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:30:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:31:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:32:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:33:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:34:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:35:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:36:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:37:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:38:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:39:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:40:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:41:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:42:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:43:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:44:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:45:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:46:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:47:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:48:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:49:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:50:00Z"
+            },
+            {
+              "beatsPerMinute": 79,
+              "time": "2026-01-07T23:51:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-07T23:52:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-07T23:53:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-07T23:54:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-07T23:55:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:56:00Z"
+            },
+            {
+              "beatsPerMinute": 79,
+              "time": "2026-01-07T23:57:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-07T23:58:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-07T23:59:00Z"
+            }
+          ],
+          "endTime": "2026-01-07T23:59:59.999Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T23:00:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-29"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:00:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-08T00:01:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-08T00:02:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:03:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:04:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-08T00:05:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:06:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-08T00:07:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-08T00:08:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:09:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:10:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:11:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:12:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-08T00:13:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T00:14:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-08T00:15:00Z"
+            },
+            {
+              "beatsPerMinute": 80,
+              "time": "2026-01-08T00:16:00Z"
+            },
+            {
+              "beatsPerMinute": 84,
+              "time": "2026-01-08T00:17:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-08T00:18:00Z"
+            },
+            {
+              "beatsPerMinute": 75,
+              "time": "2026-01-08T00:19:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:20:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T00:21:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:22:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:23:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:24:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:25:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:26:00Z"
+            },
+            {
+              "beatsPerMinute": 74,
+              "time": "2026-01-08T00:27:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:28:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:29:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:30:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:31:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:32:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:33:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:34:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:35:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:36:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:37:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:38:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:39:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:40:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:41:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:42:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T00:43:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:44:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:45:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:46:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:47:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T00:48:00Z"
+            },
+            {
+              "beatsPerMinute": 76,
+              "time": "2026-01-08T00:49:00Z"
+            },
+            {
+              "beatsPerMinute": 88,
+              "time": "2026-01-08T00:50:00Z"
+            },
+            {
+              "beatsPerMinute": 77,
+              "time": "2026-01-08T00:51:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:52:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:53:00Z"
+            },
+            {
+              "beatsPerMinute": 73,
+              "time": "2026-01-08T00:54:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T00:55:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T00:56:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T00:57:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T00:58:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T00:59:00Z"
+            }
+          ],
+          "endTime": "2026-01-08T00:59:59.999Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-08T00:00:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:30:37.743Z",
+            "id": "HeartRate-30"
+          },
+          "samples": [
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T01:00:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:01:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:02:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:03:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:04:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:05:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:06:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:07:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:08:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:09:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T01:10:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T01:11:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:12:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:13:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:14:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:15:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:16:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T01:17:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:18:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:19:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:20:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:21:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:22:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:23:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:24:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:25:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:26:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T01:27:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:28:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:29:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:30:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:31:00Z"
+            },
+            {
+              "beatsPerMinute": 68,
+              "time": "2026-01-08T01:32:00Z"
+            },
+            {
+              "beatsPerMinute": 72,
+              "time": "2026-01-08T01:33:00Z"
+            },
+            {
+              "beatsPerMinute": 66,
+              "time": "2026-01-08T01:34:00Z"
+            },
+            {
+              "beatsPerMinute": 65,
+              "time": "2026-01-08T01:35:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:36:00Z"
+            },
+            {
+              "beatsPerMinute": 66,
+              "time": "2026-01-08T01:37:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:38:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:39:00Z"
+            },
+            {
+              "beatsPerMinute": 68,
+              "time": "2026-01-08T01:40:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:41:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:42:00Z"
+            },
+            {
+              "beatsPerMinute": 66,
+              "time": "2026-01-08T01:43:00Z"
+            },
+            {
+              "beatsPerMinute": 71,
+              "time": "2026-01-08T01:44:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:45:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:46:00Z"
+            },
+            {
+              "beatsPerMinute": 66,
+              "time": "2026-01-08T01:47:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:48:00Z"
+            },
+            {
+              "beatsPerMinute": 70,
+              "time": "2026-01-08T01:49:00Z"
+            },
+            {
+              "beatsPerMinute": 69,
+              "time": "2026-01-08T01:50:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:51:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:52:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:53:00Z"
+            },
+            {
+              "beatsPerMinute": 66,
+              "time": "2026-01-08T01:54:00Z"
+            },
+            {
+              "beatsPerMinute": 68,
+              "time": "2026-01-08T01:55:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:56:00Z"
+            },
+            {
+              "beatsPerMinute": 67,
+              "time": "2026-01-08T01:57:00Z"
+            },
+            {
+              "beatsPerMinute": 65,
+              "time": "2026-01-08T01:58:00Z"
+            },
+            {
+              "beatsPerMinute": 65,
+              "time": "2026-01-08T01:59:00Z"
+            }
+          ],
+          "endTime": "2026-01-08T01:59:59.999Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-08T01:00:00Z"
+        }
+      ]
+    },
+    "ExerciseSession": {
+      "status": "read",
+      "records": [
+        {
+          "exerciseType": 79,
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T19:36:14.408Z",
+            "id": "ExerciseSession-1"
+          },
+          "segments": [],
+          "endTime": "2026-01-08T19:34:48.177Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "laps": [],
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-08T19:20:55.992Z"
+        },
+        {
+          "exerciseType": 79,
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-10T09:21:06.669Z",
+            "id": "ExerciseSession-2"
+          },
+          "segments": [],
+          "endTime": "2026-01-10T09:19:39.739Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "laps": [],
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-10T09:07:25.084Z"
+        },
+        {
+          "exerciseType": 79,
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-11T13:12:25.655Z",
+            "id": "ExerciseSession-3"
+          },
+          "segments": [],
+          "endTime": "2026-01-11T13:09:53.897Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "laps": [],
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-11T12:52:39.619Z"
+        }
+      ]
+    },
+    "SleepSession": {
+      "status": "read",
+      "records": [
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-08T05:31:07.101Z",
+            "id": "SleepSession-1"
+          },
+          "stages": [
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T21:40:00Z",
+              "startTime": "2026-01-07T21:27:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-07T21:40:30Z",
+              "startTime": "2026-01-07T21:40:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T21:44:30Z",
+              "startTime": "2026-01-07T21:40:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-07T22:28:00Z",
+              "startTime": "2026-01-07T21:44:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-07T22:29:30Z",
+              "startTime": "2026-01-07T22:28:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T22:43:00Z",
+              "startTime": "2026-01-07T22:29:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-07T22:44:00Z",
+              "startTime": "2026-01-07T22:43:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T22:44:30Z",
+              "startTime": "2026-01-07T22:44:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-07T22:46:30Z",
+              "startTime": "2026-01-07T22:44:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T22:49:30Z",
+              "startTime": "2026-01-07T22:46:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-07T22:50:30Z",
+              "startTime": "2026-01-07T22:49:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T22:51:30Z",
+              "startTime": "2026-01-07T22:50:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-07T22:52:00Z",
+              "startTime": "2026-01-07T22:51:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T23:05:00Z",
+              "startTime": "2026-01-07T22:52:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-07T23:50:30Z",
+              "startTime": "2026-01-07T23:05:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-07T23:52:30Z",
+              "startTime": "2026-01-07T23:50:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-07T23:53:30Z",
+              "startTime": "2026-01-07T23:52:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T00:19:30Z",
+              "startTime": "2026-01-07T23:53:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T00:20:30Z",
+              "startTime": "2026-01-08T00:19:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T00:26:00Z",
+              "startTime": "2026-01-08T00:20:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T00:27:00Z",
+              "startTime": "2026-01-08T00:26:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T00:27:30Z",
+              "startTime": "2026-01-08T00:27:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T00:49:30Z",
+              "startTime": "2026-01-08T00:27:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T00:52:30Z",
+              "startTime": "2026-01-08T00:49:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T01:22:30Z",
+              "startTime": "2026-01-08T00:52:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T01:23:00Z",
+              "startTime": "2026-01-08T01:22:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T01:26:30Z",
+              "startTime": "2026-01-08T01:23:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T01:30:30Z",
+              "startTime": "2026-01-08T01:26:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T01:33:00Z",
+              "startTime": "2026-01-08T01:30:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T01:33:30Z",
+              "startTime": "2026-01-08T01:33:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T01:40:00Z",
+              "startTime": "2026-01-08T01:33:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T02:38:30Z",
+              "startTime": "2026-01-08T01:40:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T02:40:00Z",
+              "startTime": "2026-01-08T02:38:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T02:41:00Z",
+              "startTime": "2026-01-08T02:40:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T02:59:30Z",
+              "startTime": "2026-01-08T02:41:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T03:00:00Z",
+              "startTime": "2026-01-08T02:59:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T03:00:30Z",
+              "startTime": "2026-01-08T03:00:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T03:02:00Z",
+              "startTime": "2026-01-08T03:00:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T03:02:30Z",
+              "startTime": "2026-01-08T03:02:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T03:04:00Z",
+              "startTime": "2026-01-08T03:02:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T03:23:30Z",
+              "startTime": "2026-01-08T03:04:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T03:24:00Z",
+              "startTime": "2026-01-08T03:23:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T03:39:30Z",
+              "startTime": "2026-01-08T03:24:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T03:40:00Z",
+              "startTime": "2026-01-08T03:39:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T03:40:30Z",
+              "startTime": "2026-01-08T03:40:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T03:45:30Z",
+              "startTime": "2026-01-08T03:40:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T03:47:30Z",
+              "startTime": "2026-01-08T03:45:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T04:42:00Z",
+              "startTime": "2026-01-08T03:47:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T04:43:30Z",
+              "startTime": "2026-01-08T04:42:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T04:44:00Z",
+              "startTime": "2026-01-08T04:43:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T04:44:30Z",
+              "startTime": "2026-01-08T04:44:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T04:47:30Z",
+              "startTime": "2026-01-08T04:44:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T04:51:00Z",
+              "startTime": "2026-01-08T04:47:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T04:56:00Z",
+              "startTime": "2026-01-08T04:51:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T04:56:30Z",
+              "startTime": "2026-01-08T04:56:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T05:15:00Z",
+              "startTime": "2026-01-08T04:56:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T05:17:30Z",
+              "startTime": "2026-01-08T05:15:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T05:20:00Z",
+              "startTime": "2026-01-08T05:17:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T05:21:00Z",
+              "startTime": "2026-01-08T05:20:00Z"
+            }
+          ],
+          "endTime": "2026-01-08T05:21:00Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-07T21:27:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-09T05:24:41.472Z",
+            "id": "SleepSession-2"
+          },
+          "stages": [
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T22:07:00Z",
+              "startTime": "2026-01-08T21:51:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T22:10:30Z",
+              "startTime": "2026-01-08T22:07:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T22:13:30Z",
+              "startTime": "2026-01-08T22:10:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T22:25:00Z",
+              "startTime": "2026-01-08T22:13:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T22:29:30Z",
+              "startTime": "2026-01-08T22:25:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T22:37:30Z",
+              "startTime": "2026-01-08T22:29:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T22:38:00Z",
+              "startTime": "2026-01-08T22:37:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T22:38:30Z",
+              "startTime": "2026-01-08T22:38:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T22:39:00Z",
+              "startTime": "2026-01-08T22:38:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T22:41:30Z",
+              "startTime": "2026-01-08T22:39:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T22:42:00Z",
+              "startTime": "2026-01-08T22:41:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T22:42:30Z",
+              "startTime": "2026-01-08T22:42:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T23:08:00Z",
+              "startTime": "2026-01-08T22:42:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T23:08:30Z",
+              "startTime": "2026-01-08T23:08:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T23:13:30Z",
+              "startTime": "2026-01-08T23:08:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-08T23:37:00Z",
+              "startTime": "2026-01-08T23:13:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T23:44:00Z",
+              "startTime": "2026-01-08T23:37:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T23:44:30Z",
+              "startTime": "2026-01-08T23:44:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-08T23:45:30Z",
+              "startTime": "2026-01-08T23:44:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T23:49:00Z",
+              "startTime": "2026-01-08T23:45:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T23:49:30Z",
+              "startTime": "2026-01-08T23:49:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-08T23:53:00Z",
+              "startTime": "2026-01-08T23:49:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-08T23:53:30Z",
+              "startTime": "2026-01-08T23:53:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T00:07:00Z",
+              "startTime": "2026-01-08T23:53:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T00:07:30Z",
+              "startTime": "2026-01-09T00:07:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T00:19:30Z",
+              "startTime": "2026-01-09T00:07:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T00:38:30Z",
+              "startTime": "2026-01-09T00:19:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T00:39:00Z",
+              "startTime": "2026-01-09T00:38:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T00:39:30Z",
+              "startTime": "2026-01-09T00:39:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T00:40:00Z",
+              "startTime": "2026-01-09T00:39:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T00:40:30Z",
+              "startTime": "2026-01-09T00:40:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T00:57:30Z",
+              "startTime": "2026-01-09T00:40:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T00:58:00Z",
+              "startTime": "2026-01-09T00:57:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T00:58:30Z",
+              "startTime": "2026-01-09T00:58:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T01:03:30Z",
+              "startTime": "2026-01-09T00:58:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T01:04:00Z",
+              "startTime": "2026-01-09T01:03:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T01:06:00Z",
+              "startTime": "2026-01-09T01:04:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T01:20:30Z",
+              "startTime": "2026-01-09T01:06:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T01:21:30Z",
+              "startTime": "2026-01-09T01:20:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T01:27:00Z",
+              "startTime": "2026-01-09T01:21:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T01:28:00Z",
+              "startTime": "2026-01-09T01:27:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T01:30:30Z",
+              "startTime": "2026-01-09T01:28:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T01:31:00Z",
+              "startTime": "2026-01-09T01:30:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T01:38:30Z",
+              "startTime": "2026-01-09T01:31:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T01:39:00Z",
+              "startTime": "2026-01-09T01:38:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T01:43:00Z",
+              "startTime": "2026-01-09T01:39:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T01:43:30Z",
+              "startTime": "2026-01-09T01:43:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T01:57:00Z",
+              "startTime": "2026-01-09T01:43:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T02:00:00Z",
+              "startTime": "2026-01-09T01:57:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:06:00Z",
+              "startTime": "2026-01-09T02:00:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T02:07:00Z",
+              "startTime": "2026-01-09T02:06:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:33:30Z",
+              "startTime": "2026-01-09T02:07:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:34:30Z",
+              "startTime": "2026-01-09T02:33:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:35:00Z",
+              "startTime": "2026-01-09T02:34:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:35:30Z",
+              "startTime": "2026-01-09T02:35:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:36:30Z",
+              "startTime": "2026-01-09T02:35:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:37:00Z",
+              "startTime": "2026-01-09T02:36:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:37:30Z",
+              "startTime": "2026-01-09T02:37:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:39:30Z",
+              "startTime": "2026-01-09T02:37:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:40:00Z",
+              "startTime": "2026-01-09T02:39:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:41:30Z",
+              "startTime": "2026-01-09T02:40:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:42:00Z",
+              "startTime": "2026-01-09T02:41:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:42:30Z",
+              "startTime": "2026-01-09T02:42:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:43:00Z",
+              "startTime": "2026-01-09T02:42:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-09T02:43:30Z",
+              "startTime": "2026-01-09T02:43:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:46:30Z",
+              "startTime": "2026-01-09T02:43:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T02:47:00Z",
+              "startTime": "2026-01-09T02:46:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T02:49:30Z",
+              "startTime": "2026-01-09T02:47:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:09:00Z",
+              "startTime": "2026-01-09T02:49:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:10:00Z",
+              "startTime": "2026-01-09T03:09:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:17:00Z",
+              "startTime": "2026-01-09T03:10:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:17:30Z",
+              "startTime": "2026-01-09T03:17:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:19:00Z",
+              "startTime": "2026-01-09T03:17:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:19:30Z",
+              "startTime": "2026-01-09T03:19:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:20:00Z",
+              "startTime": "2026-01-09T03:19:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:20:30Z",
+              "startTime": "2026-01-09T03:20:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:21:00Z",
+              "startTime": "2026-01-09T03:20:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:21:30Z",
+              "startTime": "2026-01-09T03:21:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:23:00Z",
+              "startTime": "2026-01-09T03:21:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:23:30Z",
+              "startTime": "2026-01-09T03:23:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T03:26:30Z",
+              "startTime": "2026-01-09T03:23:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:27:00Z",
+              "startTime": "2026-01-09T03:26:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:31:00Z",
+              "startTime": "2026-01-09T03:27:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:31:30Z",
+              "startTime": "2026-01-09T03:31:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:32:00Z",
+              "startTime": "2026-01-09T03:31:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:32:30Z",
+              "startTime": "2026-01-09T03:32:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:38:30Z",
+              "startTime": "2026-01-09T03:32:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:39:00Z",
+              "startTime": "2026-01-09T03:38:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:41:00Z",
+              "startTime": "2026-01-09T03:39:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:43:30Z",
+              "startTime": "2026-01-09T03:41:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:44:00Z",
+              "startTime": "2026-01-09T03:43:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T03:45:00Z",
+              "startTime": "2026-01-09T03:44:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T03:59:30Z",
+              "startTime": "2026-01-09T03:45:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T04:00:00Z",
+              "startTime": "2026-01-09T03:59:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T04:11:30Z",
+              "startTime": "2026-01-09T04:00:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T04:12:00Z",
+              "startTime": "2026-01-09T04:11:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T04:25:30Z",
+              "startTime": "2026-01-09T04:12:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T04:26:00Z",
+              "startTime": "2026-01-09T04:25:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T04:27:00Z",
+              "startTime": "2026-01-09T04:26:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T04:47:30Z",
+              "startTime": "2026-01-09T04:27:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T04:48:30Z",
+              "startTime": "2026-01-09T04:47:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T04:51:30Z",
+              "startTime": "2026-01-09T04:48:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T04:52:00Z",
+              "startTime": "2026-01-09T04:51:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T04:56:00Z",
+              "startTime": "2026-01-09T04:52:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T05:07:30Z",
+              "startTime": "2026-01-09T04:56:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T05:08:00Z",
+              "startTime": "2026-01-09T05:07:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T05:08:30Z",
+              "startTime": "2026-01-09T05:08:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T05:09:00Z",
+              "startTime": "2026-01-09T05:08:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-09T05:09:30Z",
+              "startTime": "2026-01-09T05:09:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T05:10:00Z",
+              "startTime": "2026-01-09T05:09:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T05:10:30Z",
+              "startTime": "2026-01-09T05:10:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T05:12:30Z",
+              "startTime": "2026-01-09T05:10:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T05:13:30Z",
+              "startTime": "2026-01-09T05:12:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-09T05:14:00Z",
+              "startTime": "2026-01-09T05:13:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-09T05:15:00Z",
+              "startTime": "2026-01-09T05:14:00Z"
+            }
+          ],
+          "endTime": "2026-01-09T05:15:00Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-08T21:51:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-11T07:17:31.797Z",
+            "id": "SleepSession-3"
+          },
+          "stages": [
+            {
+              "stage": 4,
+              "endTime": "2026-01-10T23:44:00Z",
+              "startTime": "2026-01-10T23:26:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-10T23:46:00Z",
+              "startTime": "2026-01-10T23:44:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-10T23:52:00Z",
+              "startTime": "2026-01-10T23:46:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-11T00:29:30Z",
+              "startTime": "2026-01-10T23:52:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T00:38:30Z",
+              "startTime": "2026-01-11T00:29:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T00:40:30Z",
+              "startTime": "2026-01-11T00:38:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T00:42:00Z",
+              "startTime": "2026-01-11T00:40:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T00:42:30Z",
+              "startTime": "2026-01-11T00:42:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T00:43:30Z",
+              "startTime": "2026-01-11T00:42:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T00:45:30Z",
+              "startTime": "2026-01-11T00:43:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T00:46:00Z",
+              "startTime": "2026-01-11T00:45:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T00:46:30Z",
+              "startTime": "2026-01-11T00:46:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T01:01:30Z",
+              "startTime": "2026-01-11T00:46:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T01:02:00Z",
+              "startTime": "2026-01-11T01:01:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T01:14:30Z",
+              "startTime": "2026-01-11T01:02:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-11T01:30:30Z",
+              "startTime": "2026-01-11T01:14:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T01:31:00Z",
+              "startTime": "2026-01-11T01:30:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T01:31:30Z",
+              "startTime": "2026-01-11T01:31:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T01:32:30Z",
+              "startTime": "2026-01-11T01:31:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T01:33:30Z",
+              "startTime": "2026-01-11T01:32:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T01:34:00Z",
+              "startTime": "2026-01-11T01:33:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T01:43:30Z",
+              "startTime": "2026-01-11T01:34:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-11T01:44:00Z",
+              "startTime": "2026-01-11T01:43:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T01:52:00Z",
+              "startTime": "2026-01-11T01:44:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T02:05:30Z",
+              "startTime": "2026-01-11T01:52:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T02:06:00Z",
+              "startTime": "2026-01-11T02:05:30Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T02:25:30Z",
+              "startTime": "2026-01-11T02:06:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T02:26:00Z",
+              "startTime": "2026-01-11T02:25:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T02:43:00Z",
+              "startTime": "2026-01-11T02:26:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-11T02:44:00Z",
+              "startTime": "2026-01-11T02:43:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T02:44:30Z",
+              "startTime": "2026-01-11T02:44:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T02:47:30Z",
+              "startTime": "2026-01-11T02:44:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T02:59:30Z",
+              "startTime": "2026-01-11T02:47:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-11T03:23:30Z",
+              "startTime": "2026-01-11T02:59:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T03:25:00Z",
+              "startTime": "2026-01-11T03:23:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T03:32:00Z",
+              "startTime": "2026-01-11T03:25:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T03:45:00Z",
+              "startTime": "2026-01-11T03:32:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T03:46:00Z",
+              "startTime": "2026-01-11T03:45:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T03:46:30Z",
+              "startTime": "2026-01-11T03:46:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T03:47:00Z",
+              "startTime": "2026-01-11T03:46:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T03:47:30Z",
+              "startTime": "2026-01-11T03:47:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T03:48:30Z",
+              "startTime": "2026-01-11T03:47:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T03:51:30Z",
+              "startTime": "2026-01-11T03:48:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T03:52:30Z",
+              "startTime": "2026-01-11T03:51:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T03:59:30Z",
+              "startTime": "2026-01-11T03:52:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T04:01:30Z",
+              "startTime": "2026-01-11T03:59:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T04:19:30Z",
+              "startTime": "2026-01-11T04:01:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T04:24:00Z",
+              "startTime": "2026-01-11T04:19:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T04:26:00Z",
+              "startTime": "2026-01-11T04:24:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T04:27:00Z",
+              "startTime": "2026-01-11T04:26:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T04:27:30Z",
+              "startTime": "2026-01-11T04:27:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T04:30:00Z",
+              "startTime": "2026-01-11T04:27:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T04:30:30Z",
+              "startTime": "2026-01-11T04:30:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T04:53:00Z",
+              "startTime": "2026-01-11T04:30:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T04:53:30Z",
+              "startTime": "2026-01-11T04:53:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T04:55:30Z",
+              "startTime": "2026-01-11T04:53:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T04:58:00Z",
+              "startTime": "2026-01-11T04:55:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T04:59:00Z",
+              "startTime": "2026-01-11T04:58:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:08:30Z",
+              "startTime": "2026-01-11T04:59:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T05:09:30Z",
+              "startTime": "2026-01-11T05:08:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:15:00Z",
+              "startTime": "2026-01-11T05:09:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T05:15:30Z",
+              "startTime": "2026-01-11T05:15:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:30:00Z",
+              "startTime": "2026-01-11T05:15:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T05:31:00Z",
+              "startTime": "2026-01-11T05:30:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:35:30Z",
+              "startTime": "2026-01-11T05:31:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T05:36:30Z",
+              "startTime": "2026-01-11T05:35:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:37:00Z",
+              "startTime": "2026-01-11T05:36:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T05:37:30Z",
+              "startTime": "2026-01-11T05:37:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:45:30Z",
+              "startTime": "2026-01-11T05:37:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T05:46:00Z",
+              "startTime": "2026-01-11T05:45:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T05:47:30Z",
+              "startTime": "2026-01-11T05:46:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T06:11:00Z",
+              "startTime": "2026-01-11T05:47:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T06:11:30Z",
+              "startTime": "2026-01-11T06:11:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-11T06:13:00Z",
+              "startTime": "2026-01-11T06:11:30Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T06:13:30Z",
+              "startTime": "2026-01-11T06:13:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T06:44:00Z",
+              "startTime": "2026-01-11T06:13:30Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-11T06:45:00Z",
+              "startTime": "2026-01-11T06:44:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T06:45:30Z",
+              "startTime": "2026-01-11T06:45:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T06:46:00Z",
+              "startTime": "2026-01-11T06:45:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T07:06:00Z",
+              "startTime": "2026-01-11T06:46:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-11T07:07:00Z",
+              "startTime": "2026-01-11T07:06:00Z"
+            }
+          ],
+          "endTime": "2026-01-11T07:07:00Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-10T23:26:00Z"
+        },
+        {
+          "metadata": {
+            "recordingMethod": 0,
+            "device": null,
+            "dataOrigin": "com.sec.android.app.shealth",
+            "lastModifiedTime": "2026-01-12T13:19:15.172Z",
+            "id": "SleepSession-4"
+          },
+          "stages": [
+            {
+              "stage": 4,
+              "endTime": "2026-01-11T23:23:00Z",
+              "startTime": "2026-01-11T22:56:00Z"
+            },
+            {
+              "stage": 5,
+              "endTime": "2026-01-12T00:03:00Z",
+              "startTime": "2026-01-11T23:23:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-12T00:09:00Z",
+              "startTime": "2026-01-12T00:03:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-12T00:11:00Z",
+              "startTime": "2026-01-12T00:09:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-12T00:13:00Z",
+              "startTime": "2026-01-12T00:11:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-12T00:14:00Z",
+              "startTime": "2026-01-12T00:13:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-12T00:15:00Z",
+              "startTime": "2026-01-12T00:14:00Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-12T00:15:30Z",
+              "startTime": "2026-01-12T00:15:00Z"
+            },
+            {
+              "stage": 6,
+              "endTime": "2026-01-12T00:16:00Z",
+              "startTime": "2026-01-12T00:15:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-12T00:16:30Z",
+              "startTime": "2026-01-12T00:16:00Z"
+            },
+            {
+              "stage": 1,
+              "endTime": "2026-01-12T00:19:00Z",
+              "startTime": "2026-01-12T00:16:30Z"
+            },
+            {
+              "stage": 4,
+              "endTime": "2026-01-12T00:22:00Z",
+              "startTime": "2026-01-12T00:19:00Z"
+            }
+          ],
+          "endTime": "2026-01-12T00:22:00Z",
+          "endZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startZoneOffset": {
+            "totalSeconds": 7200,
+            "id": "+02:00"
+          },
+          "startTime": "2026-01-11T22:56:00Z"
+        }
+      ]
+    },
+    "RestingHeartRate": {
+      "status": "read",
+      "records": []
+    }
+  }
+}

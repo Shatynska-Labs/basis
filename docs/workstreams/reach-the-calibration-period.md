@@ -8,9 +8,9 @@
 
 1. `add-identity-profile` — the user's time zone and heart-rate zone parameters.
 2. `choose-durable-data-storage` — where durable data lives, in ADR-0014.
-3. `move-to-durable-data-storage` — production's own PostgreSQL container, its two off-host backups and their rehearsed restores, a copy of the shared-instance database into it, then production's `DATABASE_URL`; staging stays in its shared instance.
-4. `probe-the-database-before-delivery` — the infrastructure repository's probe before delivery.
-5. `ingest-health-connect-metrics` — `metrics`' idempotent ingestion behind the Health Connect anti-corruption layer.
+3. `probe-the-database-before-delivery` — the infrastructure repository's probe before delivery.
+4. `ingest-health-connect-metrics` — `metrics`' idempotent ingestion behind the Health Connect anti-corruption layer.
+5. `move-to-durable-data-storage` — production's own PostgreSQL container, its two off-host backups and their rehearsed restores, a copy of the shared-instance database into it, then production's `DATABASE_URL`; staging stays in its shared instance.
 6. `sync-health-connect-from-the-mobile-app` — the Expo dev build setting the user's time zone from the device, reading Health Connect and syncing in the background, verified by hand under battery optimization on the reference device.
 7. `retire-the-health-connect-intake` — remove Phase 0's temporary intake.
 

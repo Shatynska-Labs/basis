@@ -44,6 +44,9 @@
     },
     {
       "path": "./libs/metrics/contracts"
+    },
+    {
+      "path": "./tools/health-connect-fixtures"
     }
   ]
 }

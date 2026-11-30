@@ -141,6 +141,7 @@ jobs:
           target: staging
           deploy-host: ${{ vars.MAIN_STAGING_DEPLOY_HOST }}
           deploy-ssh-key: ${{ secrets.BASIS_API_DEPLOY_SSH_KEY }}
+          probe-ssh-key: ${{ secrets.BASIS_API_PROBE_SSH_KEY }}
           database-password: ${{ secrets.BASIS_API_DATABASE_PASSWORD }}
           google-client-ids: ${{ vars.BASIS_API_GOOGLE_CLIENT_IDS }}
           signup-allowed-emails: ${{ secrets.BASIS_API_SIGNUP_ALLOWED_EMAILS }}

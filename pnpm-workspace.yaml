@@ -17,6 +17,9 @@ allowBuilds:
   # through @nx/expo's tooling, it loads its prebuilt platform package and
   # needs no build from source.
   '@parcel/watcher': false
+  # Declined (read-health-connect-on-the-device): reached through eas-cli's
+  # logger, an optional DTrace binding nothing here uses.
+  dtrace-provider: false
   protobufjs: false
   ssh2: false
 engineStrict: true

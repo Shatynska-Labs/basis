@@ -29,9 +29,9 @@
 ## 6. On the reference device
 
 - [ ] 6.1 Operator: `eas init` under `shatynskas-team`, then a `development` EAS build of this branch; install the APK on the reference device (design decision 5)
-- [ ] 6.2 Operator: grant the permissions, export, and place the file outside the repository (design decision 8)
+- [x] 6.2 Operator: grant the permissions, export, and place the file outside the repository (design decision 8)
 - [ ] 6.3 Scrub the export, completing the tool's known fields against what it holds, and commit `tools/health-connect-fixtures/recorded/reference-device.json` with its README after the operator has reviewed its diff (design decisions 6, 7)
-- [ ] 6.4 ADR-0001: record the five single-read findings from the export (record shapes, heart-rate sample density, resting heart rate, the writer per type, the full set of sleep stages), absent ones as absent
+- [x] 6.4 ADR-0001: record the five single-read findings from the export (record shapes, heart-rate sample density, resting heart rate, the writer per type, the full set of sleep stages), absent ones as absent
 
 - [ ] 6.5 Re-run 5.1's commands on the branch head after the fixtures and the ADR edit
 

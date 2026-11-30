@@ -9,9 +9,9 @@
 // migration record's schema is `drizzle` (add-persistence-skeleton design
 // decision 4). The revised scenario "The baseline creates nothing" is
 // unchanged in text and stays covered by migration-schemas.integration.spec.ts.
-// The scenario "Identity's tables are in its schema" as it stood before this
-// change is asserted by metrics-migration-schemas.integration.spec.ts, listed
-// as an obsolete candidate in test-plan.md.
+// The scenario "Identity's tables are in its schema", revised again by
+// ingest-health-connect-metrics, is asserted by
+// metric-records-migration.integration.spec.ts.
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -36,19 +36,6 @@ const migrate = (env: Record<string, string>) => {
   };
 };
 
-/** The tables outside the system schemas and the migration record's, as `schema.table`, sorted. Found in migration-schemas.integration.spec.ts. */
-const tablesOutsideRecord = (url: string) =>
-  withClient(url, async (client) =>
-    (
-      await client.query<{ name: string }>(
-        `select table_schema || '.' || table_name as name
-           from information_schema.tables
-          where table_schema not in ('drizzle', 'pg_catalog', 'information_schema')
-          order by 1`,
-      )
-    ).rows.map((row) => row.name),
-  );
-
 // ---------------------------------------------------------------------------
 
 describe('api-persistence: the migration history starts with a baseline (as revised by add-identity-profile)', () => {
@@ -59,15 +46,6 @@ describe('api-persistence: the migration history starts with a baseline (as revi
     const run = migrate({ DATABASE_URL: url });
     expect(run.status, run.output).toBe(0);
   }, 120_000);
-
-  it("identity's tables are in its schema: the tables outside the migration record are exactly identity.profiles, identity.sessions, identity.users and metrics.health_connect_deliveries (specified)", async () => {
-    expect(await tablesOutsideRecord(url)).toEqual([
-      'identity.profiles',
-      'identity.sessions',
-      'identity.users',
-      'metrics.health_connect_deliveries',
-    ]);
-  });
 
   describe('identity.profiles (derived from design decision 2)', () => {
     it('has user_id uuid not null, time_zone text, birth_year and entered_max_heart_rate smallint, each nullable, and updated_at timestamptz not null', async () => {

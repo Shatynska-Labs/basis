@@ -66,3 +66,6 @@ export const HealthConnectSummaryResponse = z.object({
 export type HealthConnectSummaryResponse = z.infer<
   typeof HealthConnectSummaryResponse
 >;
+
+export * from './health-connect-records.js';
+export * from './metric-records.js';

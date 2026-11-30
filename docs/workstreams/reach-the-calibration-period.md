@@ -16,7 +16,7 @@
 8. `retire-the-health-connect-intake` — remove Phase 0's temporary intake.
 
 - **Not in scope**: `invite-users-to-sign-up`; ingestion keys for a third-party bridge (decision 3); the `habits` evaluation of the calibration period itself (roadmap Phase 2); provisioning Redis and Object Storage for photos (roadmap Phase 1's deployment line), which ADR-0014 decides and the phase that first uses each provisions.
-- **Open questions**: the points ADR-0001's Phase 0 findings leave unverified that one read of the device answers (record shapes, heart-rate sample density, resting heart rate, the writer per type, the full set of sleep stages), owed by `read-health-connect-on-the-device`; open question 2 of `docs/product/06-risks-and-open-questions.md` (strength workout detection), resends and latency, which need sync over time, owed by `sync-health-connect-from-the-mobile-app`.
+- **Open questions**: the points ADR-0001's device read findings leave open, which need sync over time: open question 2 of `docs/product/06-risks-and-open-questions.md` (strength workout detection), whether resting heart rate is ever written, why a night's sleep is missing or cut short, resends and latency, owed by `sync-health-connect-from-the-mobile-app`.
 - **Opened**: 2026-10-24, by the operator, through `adopt-workstreams`.
 
 ## Decisions

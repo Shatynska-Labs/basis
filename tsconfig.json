@@ -47,6 +47,9 @@
     },
     {
       "path": "./tools/health-connect-fixtures"
+    },
+    {
+      "path": "./apps/mobile"
     }
   ]
 }

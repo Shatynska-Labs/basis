@@ -14,7 +14,8 @@ A habit never talks to a data source directly — only to a metric. Each source
 | Metric            | Meaning                                                                    | Sources                     |
 | ----------------- | -------------------------------------------------------------------------- | --------------------------- |
 | `steps`           | steps over an interval                                                     | Health Connect              |
-| `hr_zone_minutes` | minutes in a heart-rate zone (zones derived from max HR in the profile)    | Health Connect (heart rate) |
+| `heart_rate`      | heart-rate samples over an interval: time and beats per minute             | Health Connect              |
+| `hr_zone_minutes` | minutes in a heart-rate zone (zones derived from max HR in the profile)    | derived from `heart_rate`   |
 | `workout`         | session: type, start, end, duration                                        | Health Connect, manual      |
 | `sleep`           | session: sleep onset, wake-up, duration (asleep stages only, if available) | Health Connect              |
 | `meal`            | meal: time, photo, slot, plate score                                       | app (`nutrition` context)   |
@@ -40,7 +41,7 @@ type MetricRecord = {
 Consistency with Health Connect: steps are the daily total as Health Connect computes it
 (de-duplicated across phone and wearable); sleep counts only asleep stages when the device records them.
 
-Heart-rate zones for `hr_zone_minutes` come from the user's profile (`identity`): the maximum heart rate is the value the user entered, else the Tanaka formula `208 − 0.7 × age` from the birth year, and zones 1–5 start at 50, 60, 70, 80 and 90 % of it, zone 5 open above (`add-identity-profile`).
+`hr_zone_minutes` is derived from `heart_rate` samples when read, with the zones in effect, never stored, so a changed maximum heart rate or late samples need no recomputation (`ingest-health-connect-metrics`). Heart-rate zones for `hr_zone_minutes` come from the user's profile (`identity`): the maximum heart rate is the value the user entered, else the Tanaka formula `208 − 0.7 × age` from the birth year, and zones 1–5 start at 50, 60, 70, 80 and 90 % of it, zone 5 open above (`add-identity-profile`).
 
 ## 2. Habit rule — `habits` context
 

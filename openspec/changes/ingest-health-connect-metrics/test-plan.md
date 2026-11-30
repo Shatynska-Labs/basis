@@ -258,3 +258,18 @@ After the tests were written:
 No previously passing test changed state. The new files pass `eslint` and are formatted with Prettier. `typecheck` was not run: it fails by design on the absent modules until the implementation exists.
 
 No instruction addressed to the test author was found in the change's artifacts.
+
+## Dispositions (implementation)
+
+Recorded during `build:applying`, against the entries above.
+
+**Obsolete candidate 1** (`identity-profiles-migration.integration.spec.ts` › `identity's tables are in its schema: … exactly identity.profiles, identity.sessions, identity.users and metrics.health_connect_deliveries`): **removed**, with the now-unused `tablesOutsideRecord` declaration of that file. It failed once `0004_metric_records.sql` existed, as predicted, and the revised scenario is asserted in full by M › `identity's tables are in its schema`.
+
+**Missing shared arrangement**: every entry is **kept** local.
+
+- `fixture`, `fixtureRequest`, `firstOf`, `Json` (C); `fixture`, `dailyTotals`, `fixtureRecord`, `sleepSession`, `exerciseOfType` (T); `fixture`, `fixtureRecord`, `dailyTotals`, `withMetadata`, `heartRate`, `sleepSession` (I): kept. They read Health Connect-specific data, and `libs/shared/testing` depends on no workspace library and holds generic helpers only (AGENTS.md, Testing Strategy). Exporting the fixture from `tools/health-connect-fixtures` is a decision about the project's testing strategy, not a step of this change.
+- `Translated`, `Outcome`, `outcome`, `translate`, `only`, `instant`, `asJson` (T): kept. `translateHealthConnectRecords` answers a `Result`, which `outcome` already reads; calling it directly would change only how the answer is unwrapped, and these readers are particular to this spec.
+- `Record_` (A): kept. It is a structural subset of `MetricRecord` used only to build values passed as `never`; importing `MetricRecord` would narrow the builders' `metric` and change no assertion.
+- `recordingRepository` (A), `GoogleAccount`, `RefusedIdToken`, `fakeVerifier` (I): kept. Port fakes stay in the spec that uses them until a change decides where such fakes live (AGENTS.md, Testing Strategy).
+- `heartRate` builder (A), `heartRateRecord`, `recordsOfSize` (U), `deliveryOfSize` (I): kept. Each is one spec's value; `deliveryOfSize` retires with the intake.
+- `jsonOfSize` (U), `migrate` (I, M), `query` (I, M), `tablesOutsideRecord` (M), `capturingLogger`, `LogEntry`, `serialize`, `captureOutput` (I): kept. They are further copies of the `apps/api` helpers the backlog entry `consolidate-spec-helpers` moves together; promoting them here would edit other changes' specs, outside this change's scope.

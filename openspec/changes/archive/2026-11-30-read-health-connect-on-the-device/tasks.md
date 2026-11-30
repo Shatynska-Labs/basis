@@ -40,3 +40,8 @@
 - Confirm: the device export in 6.2 is the observation offered; otherwise the waiver class is "no observation can be made on staging" (design decision 9).
 - Archive: delete the five single-read points from `reach-the-calibration-period`'s Open questions, pointing to ADR-0001's findings, as `docs/workstreams/AGENTS.md` directs.
 - Archive on a waiver of `promote`, recorded in this change: production's API is unchanged (design decision 9).
+
+## Ship record
+
+- **Confirmed** (operator, 2026-11-30): the effect was observed on the reference device, not on staging. The development build of this branch read all five types and exported them, and the export holds what ADR-0001's "Device read findings" record. The merge's staging deploy was skipped, as the API is unchanged.
+- **`promote` waived** (operator, 2026-11-30): production's API, database and delivery are unchanged, so nothing is promoted, and the change is archived on this waiver.

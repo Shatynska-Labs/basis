@@ -100,7 +100,7 @@ const run = async (options: FakeOptions = {}) => {
     client: fake.client,
     now: NOW,
   })) as unknown as Json & {
-    types: Record<string, Json>;
+    types: Record<RecordType, Json>;
     range: Json;
   };
   return { document, calls: fake.calls };
@@ -115,7 +115,7 @@ describe('the export asks for read access to the five types', () => {
     const { calls } = await run();
 
     expect(calls.requestRead).toHaveLength(1);
-    const [requested] = calls.requestRead;
+    const requested = calls.requestRead[0] as unknown[];
     for (const permission of requested) {
       if (typeof permission !== 'string') {
         expect(permission).toMatchObject({ accessType: 'read' });
@@ -169,7 +169,7 @@ describe('each permitted type is read in full over the last seven days', () => {
     ]);
     const heartRateReads = calls.readPage.filter((c) => c.type === 'HeartRate');
     expect(heartRateReads).toHaveLength(2);
-    expect(heartRateReads[1].options.pageToken).toBe('page-2');
+    expect(heartRateReads[1]?.options.pageToken).toBe('page-2');
   });
 
   it('reads every type from seven days before the start to the start', async () => {
@@ -199,7 +199,7 @@ describe("Steps carries Health Connect's daily totals", () => {
     });
 
     expect(calls.aggregateStepsPerDay).toHaveLength(1);
-    const [range] = calls.aggregateStepsPerDay;
+    const range = calls.aggregateStepsPerDay[0] as Json;
     const firstMidnight = new Date(NOW.getTime() - 7 * DAY);
     firstMidnight.setHours(0, 0, 0, 0);
     expect(time(range.startTime)).toBe(firstMidnight.getTime());

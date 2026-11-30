@@ -14,9 +14,17 @@ const ZoneOffset = z
 
 const NonNegativeInteger = z.number().int().nonnegative();
 
+// PostgreSQL refuses NUL in text and jsonb, so a string the ingestion stores
+// is refused here, as a sender's defect, rather than failing in storage.
+const StoredText = z.string().refine((text) => !text.includes('\u0000'), {
+  message: 'must not contain NUL',
+});
+
 const Metadata = z.object({
-  id: z.string().min(1),
-  dataOrigin: z.string(),
+  id: StoredText.refine((text) => text.length > 0, {
+    message: 'must not be empty',
+  }),
+  dataOrigin: StoredText,
   lastModifiedTime: Instant,
 });
 

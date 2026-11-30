@@ -2,29 +2,29 @@
 
 ## 1. The mobile project
 
-- [ ] 1.1 Add Expo SDK 58, React Native, `react-native-health-connect`, `expo-dev-client`, `expo-build-properties`, `expo-file-system`, `expo-sharing`, `jest-expo`, `@nx/expo` and `@nx/jest` at exact versions that clear pnpm's minimum release age, with `allowBuilds` entries only where an install script is needed (design decision 2)
-- [ ] 1.2 Create `apps/mobile` (`app.json`, `eas.json` with Node and pnpm pinned, `tsconfig*.json`, Jest config, ESLint config, tags `type:app` and `scope:mobile`, which the existing boundary constraints already name) and register `@nx/expo/plugin` with `buildTargetName: "eas-build"` and `@nx/jest/plugin` in `nx.json` (design decisions 1, 5)
-- [ ] 1.3 Prove Metro resolves the app under pnpm's isolated install with `expo export --platform android`, applying decision 2's fallback only if it does not
+- [x] 1.1 Add Expo SDK 58, React Native, `react-native-health-connect`, `expo-dev-client`, `expo-build-properties`, `expo-file-system`, `expo-sharing`, `jest-expo`, `@nx/expo` and `@nx/jest` at exact versions that clear pnpm's minimum release age, with `allowBuilds` entries only where an install script is needed (design decision 2)
+- [x] 1.2 Create `apps/mobile` (`app.json`, `eas.json` with Node and pnpm pinned, `tsconfig*.json`, Jest config, ESLint config, tags `type:app` and `scope:mobile`, which the existing boundary constraints already name) and register `@nx/expo/plugin` with `buildTargetName: "eas-build"` and `@nx/jest/plugin` in `nx.json` (design decisions 1, 5)
+- [x] 1.3 Prove Metro resolves the app under pnpm's isolated install with `expo export --platform android`, applying decision 2's fallback only if it does not
 
 ## 2. The export
 
-- [ ] 2.1 Add the client port and its implementation over `react-native-health-connect` (`apps/mobile/src/health-connect/client.ts`) (design decision 3)
-- [ ] 2.2 Add `exportHealthConnect({ client, now })` (`apps/mobile/src/health-connect/export.ts`): availability, permissions, paged reads, daily step totals with their own status, per-type status; confirm the time-range form `aggregateGroupByPeriod` accepts (design decisions 3, 4)
-- [ ] 2.3 Add the export screen (`App.tsx`): the button, the per-type status, writing the file and opening the share sheet (design decision 3)
+- [x] 2.1 Add the client port and its implementation over `react-native-health-connect` (`apps/mobile/src/health-connect/client.ts`) (design decision 3)
+- [x] 2.2 Add `exportHealthConnect({ client, now })` (`apps/mobile/src/health-connect/export.ts`): availability, permissions, paged reads, daily step totals with their own status, per-type status; confirm the time-range form `aggregateGroupByPeriod` accepts (design decisions 3, 4)
+- [x] 2.3 Add the export screen (`App.tsx`): the button, the per-type status, writing the file and opening the share sheet (design decision 3)
 
 ## 3. The scrubbing tool
 
-- [ ] 3.1 Add `tools/health-connect-fixtures` with `scrub(document, { count })` and its entry point: the per-path handling table with nothing kept by default and free text and location dropped, the document's own fields, the whole-day shift, synthetic identifiers, refusal of a path with no entry (design decision 6)
-- [ ] 3.2 Add `basis-health-connect-*.json` to `.gitignore` (design decision 8)
+- [x] 3.1 Add `tools/health-connect-fixtures` with `scrub(document, { count })` and its entry point: the per-path handling table with nothing kept by default and free text and location dropped, the document's own fields, the whole-day shift, synthetic identifiers, refusal of a path with no entry (design decision 6)
+- [x] 3.2 Add `basis-health-connect-*.json` to `.gitignore` (design decision 8)
 
 ## 4. Documentation
 
-- [ ] 4.1 `AGENTS.md`: the mobile project's targets in Development Tooling (`eas-build` is never run by CI, and how a dev build is made and run with `--tunnel`), and `apps/mobile` under Testing Strategy's runners where it is not already named
-- [ ] 4.2 `apps/mobile/README.md`: linking the project (`eas init`), building the development APK, installing it, and running the dev server
+- [x] 4.1 `AGENTS.md`: the mobile project's targets in Development Tooling (`eas-build` is never run by CI, and how a dev build is made and run with `--tunnel`), and `apps/mobile` under Testing Strategy's runners where it is not already named
+- [x] 4.2 `apps/mobile/README.md`: linking the project (`eas init`), building the development APK, installing it, and running the dev server
 
 ## 5. Verification
 
-- [ ] 5.1 `pnpm nx sync:check`, `pnpm nx affected -t lint typecheck test integration build e2e`, `pnpm format:check`, `openspec validate --all --strict`, `pnpm audit --audit-level high`
+- [x] 5.1 `pnpm nx sync:check`, `pnpm nx affected -t lint typecheck test integration build e2e`, `pnpm format:check`, `openspec validate --all --strict`, `pnpm audit --audit-level high`
 
 ## 6. On the reference device
 

@@ -21,6 +21,12 @@ inputs:
   deploy-ssh-key:
     description: The private half of this application's deploy key for that host
     required: true
+  probe-ssh-key:
+    description: >-
+      The private half of this application's probe key for that host, which
+      can only ask whether the database is present
+      (probe-the-database-before-delivery design decision 5)
+    required: true
   tailscale-oauth-client-id:
     description: The tailnet OAuth client
     required: true
@@ -66,6 +72,7 @@ runs:
         TARGET: ${{ inputs.target }}
         DEPLOY_HOST: ${{ inputs.deploy-host }}
         DEPLOY_SSH_KEY: ${{ inputs.deploy-ssh-key }}
+        PROBE_SSH_KEY: ${{ inputs.probe-ssh-key }}
         TAILSCALE_OAUTH_CLIENT_ID: ${{ inputs.tailscale-oauth-client-id }}
         TAILSCALE_OAUTH_SECRET: ${{ inputs.tailscale-oauth-secret }}
         BASE_DOMAIN: ${{ inputs.base-domain }}
@@ -77,7 +84,7 @@ runs:
       run: |
         set -euo pipefail
         missing=''
-        for name in TARGET DEPLOY_HOST DEPLOY_SSH_KEY TAILSCALE_OAUTH_CLIENT_ID TAILSCALE_OAUTH_SECRET BASE_DOMAIN IMAGE_DIGEST COMMIT COMPOSE_DIR DATABASE_PASSWORD GOOGLE_CLIENT_IDS; do
+        for name in TARGET DEPLOY_HOST DEPLOY_SSH_KEY PROBE_SSH_KEY TAILSCALE_OAUTH_CLIENT_ID TAILSCALE_OAUTH_SECRET BASE_DOMAIN IMAGE_DIGEST COMMIT COMPOSE_DIR DATABASE_PASSWORD GOOGLE_CLIENT_IDS; do
           if [ -z "${!name:-}" ]; then
             missing="$missing $name"
           fi
@@ -99,6 +106,25 @@ runs:
         oauth-secret: ${{ inputs.tailscale-oauth-secret }}
         tags: tag:ci
         ping: ${{ inputs.deploy-host }}
+
+    # Before anything is rendered or delivered: only `empty` and `populated`
+    # deliver, and every other answer fails here without retrying
+    # (probe-the-database-before-delivery design decisions 1 to 4). The probe
+    # key's forced command on the host is the probe alone.
+    - name: Probe the database
+      shell: bash
+      env:
+        DEPLOY_HOST: ${{ inputs.deploy-host }}
+        PROBE_SSH_KEY: ${{ inputs.probe-ssh-key }}
+        DATABASE_PASSWORD: ${{ inputs.database-password }}
+      run: |
+        set -euo pipefail
+        key="$RUNNER_TEMP/probe_key"
+        known_hosts="$RUNNER_TEMP/probe_known_hosts"
+        (umask 077 && printf '%s\n' "$PROBE_SSH_KEY" >"$key")
+        ssh-keyscan -T 15 "$DEPLOY_HOST" >"$known_hosts"
+        PROBE_KEY_FILE="$key" KNOWN_HOSTS="$known_hosts" \
+          node "$GITHUB_ACTION_PATH/../../../tools/delivery/src/probe-database.ts"
 
     - name: Render .env
       id: render

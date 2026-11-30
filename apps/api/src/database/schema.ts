@@ -9,5 +9,6 @@ export {
 } from '@basis/identity-infrastructure';
 export {
   healthConnectDeliveries,
+  metricRecords,
   metrics,
 } from '@basis/metrics-infrastructure';

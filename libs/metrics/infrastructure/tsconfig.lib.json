@@ -16,6 +16,9 @@
       "path": "../../shared/infrastructure/tsconfig.lib.json"
     },
     {
+      "path": "../../shared/core/tsconfig.lib.json"
+    },
+    {
       "path": "../contracts/tsconfig.lib.json"
     },
     {

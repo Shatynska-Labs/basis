@@ -29,6 +29,13 @@
       "when": 1794142606281,
       "tag": "0003_identity_profiles",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796065097343,
+      "tag": "0004_metric_records",
+      "breakpoints": true
     }
   ]
 }

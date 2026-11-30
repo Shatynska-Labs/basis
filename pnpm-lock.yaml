@@ -481,6 +481,9 @@ importers:
       '@basis/metrics-contracts':
         specifier: workspace:*
         version: link:../contracts
+      '@basis/shared-core':
+        specifier: workspace:*
+        version: link:../../shared/core
       '@basis/shared-infrastructure':
         specifier: workspace:*
         version: link:../../shared/infrastructure

@@ -30,12 +30,17 @@ The tool SHALL shift every instant in the excerpt, including the export's time, 
 
 ### Requirement: Identifiers are replaced and devices are not named
 
-The tool SHALL replace each record's identifier with a synthetic one derived from its type and position, SHALL remove client record identifiers and any device manufacturer or model, and SHALL keep the writing application's package name and the device type.
+The tool SHALL replace each record's identifier with a synthetic one derived from its type and position, SHALL remove client record identifiers and any device manufacturer or model, and SHALL keep the writing application's package name and the device type, except that the per-device last segment of Health Connect's own step-counter package (`com.android.healthconnect.phone.<hash>`) SHALL be replaced with `device`.
 
 #### Scenario: A record's metadata
 
 - **WHEN** a record's metadata holds an id, a client record id, `com.sec.android.app.shealth` as its data origin, and a device of type watch with a manufacturer and a model
 - **THEN** in the excerpt its id is synthetic, it has no client record id, its data origin is `com.sec.android.app.shealth`, and its device holds only the type watch
+
+#### Scenario: Health Connect's own step counter
+
+- **WHEN** a Steps record and a daily total name `com.android.healthconnect.phone.jd0000` as their data origin
+- **THEN** in the excerpt both name `com.android.healthconnect.phone.device`, and `jd0000` appears nowhere
 
 ### Requirement: Every field has a stated handling
 

@@ -11,7 +11,7 @@
 
 import { readFileSync, writeFileSync } from 'node:fs';
 
-type Handling = 'keep' | 'shift' | 'synthesize' | 'drop';
+type Handling = 'keep' | 'shift' | 'synthesize' | 'origin' | 'drop';
 type Table = Record<string, Handling>;
 type Json = Record<string, unknown>;
 
@@ -27,7 +27,7 @@ type RecordType = (typeof TYPES)[number];
 // Fields every record carries (react-native-health-connect 4.1.3).
 const METADATA: Table = {
   'metadata.id': 'synthesize',
-  'metadata.dataOrigin': 'keep',
+  'metadata.dataOrigin': 'origin',
   'metadata.lastModifiedTime': 'shift',
   'metadata.clientRecordId': 'drop',
   'metadata.clientRecordVersion': 'drop',
@@ -35,13 +35,17 @@ const METADATA: Table = {
   'metadata.device.manufacturer': 'drop',
   'metadata.device.model': 'drop',
   'metadata.device.type': 'keep',
+  'metadata.manufacturer': 'drop',
+  'metadata.model': 'drop',
 };
 
 const INTERVAL: Table = {
   startTime: 'shift',
   endTime: 'shift',
-  startZoneOffset: 'keep',
-  endZoneOffset: 'keep',
+  'startZoneOffset.id': 'keep',
+  'startZoneOffset.totalSeconds': 'keep',
+  'endZoneOffset.id': 'keep',
+  'endZoneOffset.totalSeconds': 'keep',
 };
 
 // Free text and location are always dropped (design decision 6).
@@ -79,7 +83,8 @@ const RECORDS: Record<RecordType, Table> = {
   RestingHeartRate: {
     ...METADATA,
     time: 'shift',
-    zoneOffset: 'keep',
+    'zoneOffset.id': 'keep',
+    'zoneOffset.totalSeconds': 'keep',
     beatsPerMinute: 'keep',
   },
 };
@@ -103,7 +108,7 @@ const DAILY_TOTALS: Table = {
   'totals[].endTime': 'shift',
   'totals[].zoneOffset': 'keep',
   'totals[].result.COUNT_TOTAL': 'keep',
-  'totals[].result.dataOrigins[]': 'keep',
+  'totals[].result.dataOrigins[]': 'origin',
 };
 
 const TIMESTAMP =
@@ -111,6 +116,13 @@ const TIMESTAMP =
 const DAY = 86_400_000;
 // The week every excerpt is moved into, reckoned in UTC.
 const TARGET_MONDAY = Date.UTC(2026, 0, 5);
+
+// Health Connect's own step counter writes as a package whose last segment is
+// a per-device hash: an install identifier, so it is replaced and the rest of
+// the package name kept (reach-the-calibration-period decision 5).
+const PHONE_ORIGIN = /^(com\.android\.healthconnect\.phone)\.[^.]+$/;
+const originOf = (value: unknown): unknown =>
+  typeof value === 'string' ? value.replace(PHONE_ORIGIN, '$1.device') : value;
 
 const isObject = (value: unknown): value is Json =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -125,7 +137,11 @@ const instantOf = (value: unknown): number => {
   if (!TIMESTAMP.test(text)) {
     throw new Error(`'${text}' is not an ISO 8601 timestamp.`);
   }
-  const instant = Date.parse(text);
+  // A timestamp without an offset, such as a daily total's local bounds, is
+  // read as UTC, as it is written back.
+  const instant = Date.parse(
+    /(Z|[+-]\d\d:\d\d)$/.test(text) ? text : `${text}Z`,
+  );
   if (Number.isNaN(instant)) {
     throw new Error(`'${text}' is not a valid timestamp.`);
   }
@@ -178,7 +194,9 @@ const inspect = (
     if (handling === 'shift') {
       instants.push(instantOf(child));
     } else if (handling === undefined) {
-      if (
+      if (child === null && hasBeneath(table, childPath)) {
+        // An absent group, such as a record with no device, is kept as null.
+      } else if (
         (isObject(child) || Array.isArray(child)) &&
         hasBeneath(table, childPath)
       ) {
@@ -206,7 +224,9 @@ const rewrite = (
         ? shiftTimestamp(element, days)
         : handling === 'keep'
           ? element
-          : rewrite(element, table, elementPath, days, synthetic),
+          : handling === 'origin'
+            ? originOf(element)
+            : rewrite(element, table, elementPath, days, synthetic),
     );
   }
   if (!isObject(value)) return value;
@@ -218,6 +238,7 @@ const rewrite = (
     if (handling === 'keep') out[key] = child;
     else if (handling === 'shift') out[key] = shiftTimestamp(child, days);
     else if (handling === 'synthesize') out[key] = synthetic;
+    else if (handling === 'origin') out[key] = originOf(child);
     else out[key] = rewrite(child, table, childPath, days, synthetic);
   }
   return out;

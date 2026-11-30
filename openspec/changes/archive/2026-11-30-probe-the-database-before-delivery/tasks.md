@@ -22,3 +22,8 @@
 ## Workflow follow-up
 
 - Confirm on staging: the merge's staging deploy log shows the probe step answering `populated` before the delivery, and the deploy succeeds.
+
+## Ship record
+
+- **Confirmed on staging** (operator, 2026-11-30): the merge's staging deploy (`9540c06`) logged `The database probe answered populated.` before delivering, and staging's `/health` named the merged commit.
+- **In production** (2026-11-30): the operator promoted `97b0f96`, which includes this change; the promotion's probe answered `populated` and production's `/health` named the promoted commit.

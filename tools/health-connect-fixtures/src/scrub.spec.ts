@@ -146,10 +146,12 @@ const shiftedBy = (timestamp: string, days: number) => {
   return { local: moved.toISOString().slice(0, 23), offset };
 };
 
+// Typed as present: an absent entry fails the assertion that reads it.
+type Records = [Json, Json, ...Json[]];
 const typeOf = (excerpt: unknown, type: string) =>
-  (excerpt as { types: Record<string, Json> }).types[type];
+  (excerpt as { types: Record<string, Json> }).types[type] as Json;
 const recordsOf = (excerpt: unknown, type: string) =>
-  (typeOf(excerpt, type).records ?? []) as Json[];
+  (typeOf(excerpt, type).records ?? []) as Records;
 
 // 2026-11-23 (Monday) back to Monday 2026-01-05 is 46 whole weeks.
 const SHIFT_FROM_WEEK_OF_NOV_23 = -322;
@@ -173,7 +175,7 @@ describe('an excerpt keeps a few records per type', () => {
 
     const kept = recordsOf(excerpt, 'HeartRate');
     expect(kept).toHaveLength(5);
-    expect(kept.map((r) => (r.samples as Json[])[0].beatsPerMinute)).toEqual([
+    expect(kept.map((r) => (r.samples as [Json])[0].beatsPerMinute)).toEqual([
       60, 61, 62, 63, 64,
     ]);
   });
@@ -257,7 +259,7 @@ describe('timestamps are shifted by whole days with their offsets kept', () => {
     expect(parts(scrubbed.startTime)).toEqual(
       shiftedBy('2026-11-26T05:30:00-05:00', SHIFT_FROM_WEEK_OF_NOV_23),
     );
-    expect(parts((scrubbed.samples as Json[])[0].time)).toEqual(
+    expect(parts((scrubbed.samples as [Json])[0].time)).toEqual(
       shiftedBy('2026-11-26T05:30:00-05:00', SHIFT_FROM_WEEK_OF_NOV_23),
     );
   });
@@ -488,10 +490,16 @@ describe("the document's own fields are carried over", () => {
     expect(kept).toHaveLength(8);
     kept.forEach((total, n) => {
       expect(parts(total.startTime)).toEqual(
-        shiftedBy(totals[n].startTime, SHIFT_FROM_WEEK_OF_NOV_23),
+        shiftedBy(
+          (totals[n] as ReturnType<typeof dailyTotal>).startTime,
+          SHIFT_FROM_WEEK_OF_NOV_23,
+        ),
       );
       expect(parts(total.endTime)).toEqual(
-        shiftedBy(totals[n].endTime, SHIFT_FROM_WEEK_OF_NOV_23),
+        shiftedBy(
+          (totals[n] as ReturnType<typeof dailyTotal>).endTime,
+          SHIFT_FROM_WEEK_OF_NOV_23,
+        ),
       );
       expect((total.result as Json).COUNT_TOTAL).toBe(1000 + n);
     });

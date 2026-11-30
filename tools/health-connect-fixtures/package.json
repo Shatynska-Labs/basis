@@ -1,0 +1,14 @@
+{
+  "name": "@basis/health-connect-fixtures",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "nx": {
+    "name": "health-connect-fixtures",
+    "tags": [
+      "scope:tooling",
+      "type:tooling"
+    ]
+  },
+  "dependencies": {}
+}

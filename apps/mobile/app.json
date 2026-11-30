@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Basis",
+    "slug": "basis",
+    "owner": "shatynskas-team",
+    "version": "0.0.1",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.shatynskalabs.basis",
+      "permissions": [
+        "android.permission.health.READ_STEPS",
+        "android.permission.health.READ_HEART_RATE",
+        "android.permission.health.READ_EXERCISE",
+        "android.permission.health.READ_SLEEP",
+        "android.permission.health.READ_RESTING_HEART_RATE"
+      ]
+    },
+    "plugins": [
+      "expo-dev-client",
+      "react-native-health-connect",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "0ad46b53-e85e-435c-bffe-11d7dcfbbaa6"
+      }
+    }
+  }
+}

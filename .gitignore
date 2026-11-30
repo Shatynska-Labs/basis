@@ -49,3 +49,7 @@ pnpm-debug.log*
 *.mobileprovision
 vitest.config.*.timestamp*
 .vitest
+
+# A raw Health Connect export from the mobile app: real health data, never
+# committed (read-health-connect-on-the-device design decision 8).
+basis-health-connect-*.json

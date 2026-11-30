@@ -28,6 +28,8 @@ const frameworkAndSdkPackages = [
   'react-native',
   'expo',
   'expo-*',
+  // read-health-connect-on-the-device: the mobile app's Health Connect SDK.
+  'react-native-health-connect',
   '@aws-sdk/*',
   'openai',
   '@anthropic-ai/*',

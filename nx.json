@@ -40,6 +40,18 @@
         "testTargetName": "test",
         "testMode": "run"
       }
+    },
+    {
+      "plugin": "@nx/expo/plugin",
+      "options": {
+        "buildTargetName": "eas-build"
+      }
+    },
+    {
+      "plugin": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
     }
   ],
   "targetDefaults": {
@@ -55,5 +67,6 @@
         "command": "vitest run --config vitest.integration.config.mts"
       }
     }
-  }
+  },
+  "analytics": false
 }

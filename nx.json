@@ -67,5 +67,6 @@
         "command": "vitest run --config vitest.integration.config.mts"
       }
     }
-  }
+  },
+  "analytics": false
 }

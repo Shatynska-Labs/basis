@@ -2,7 +2,7 @@
 #   docker build -f apps/api/Dockerfile --build-arg APP_VERSION=<sha> .
 # (deploy-api-skeleton design decision 5)
 
-FROM node:24.22.2-trixie-slim@sha256:54f84b4cf8432b21aaffd5d3ce8d41e12cea0d10d33c09d2f3c9879d49d6b446 AS build
+FROM node:24.22.3-trixie-slim@sha256:4d00acb4bcc42c454c4eb801526f7ad7f772ea3bd4fd168c5cc2e384abcbb9d4 AS build
 WORKDIR /workspace
 ENV NX_DAEMON=false NX_NO_CLOUD=true
 RUN corepack enable
@@ -11,7 +11,7 @@ RUN pnpm install --frozen-lockfile
 RUN pnpm nx build api
 RUN pnpm deploy --filter api --prod /deploy
 
-FROM node:24.22.2-trixie-slim@sha256:54f84b4cf8432b21aaffd5d3ce8d41e12cea0d10d33c09d2f3c9879d49d6b446
+FROM node:24.22.3-trixie-slim@sha256:4d00acb4bcc42c454c4eb801526f7ad7f772ea3bd4fd168c5cc2e384abcbb9d4
 ARG APP_VERSION=
 ENV NODE_ENV=production APP_VERSION=${APP_VERSION}
 WORKDIR /app
